@@ -1,0 +1,114 @@
+/* Estilos personalizados */
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Animaciones */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-row {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-row:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.animate-row:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.animate-row:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.animate-row:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+/* Estilos de las cajas */
+.apellido-box,
+.materia-box,
+.hobby-box {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.apellido-box:hover {
+    transform: translateY(-10px);
+    border-color: #28a745;
+    background-color: #d4edda !important;
+}
+
+.materia-box:hover {
+    transform: translateY(-10px);
+    border-color: #17a2b8;
+    background-color: #d1ecf1 !important;
+}
+
+.hobby-box:hover {
+    transform: translateY(-10px);
+    border-color: #ffc107;
+    background-color: #fff3cd !important;
+}
+
+/* Estilos de las tarjetas */
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.card-header {
+    border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    h1.display-4 {
+        font-size: 2rem;
+    }
+    
+    h2.display-5 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Efectos adicionales */
+.shadow-lg {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+i.fa-3x {
+    transition: transform 0.3s ease;
+}
+
+.hobby-box:hover i.fa-3x {
+    transform: rotate(360deg);
+}
